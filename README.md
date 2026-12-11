@@ -19,3 +19,4 @@ bash create_lab.sh <indir> <outdir>
 ```bash
 python HOME-pairwise 	-t CG 	-i <path_to_lab_file> 	-o <outdir>
 ```
+also needs HOME-pairwise and HOME_R.R
