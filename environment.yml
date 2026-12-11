@@ -1,9 +1,10 @@
-
 name: HOMEenv
+
 channels:
   - https://repo.anaconda.com/pkgs/free
-  - conda-forge
   - defaults
+  - conda-forge
+
 dependencies:
   - python=2.7.15
   - numpy=1.10
@@ -12,3 +13,4 @@ dependencies:
   - scikit-learn=0.16.1
   - statsmodels=0.6.1
   - r-base
+  - libgfortran=1.0
