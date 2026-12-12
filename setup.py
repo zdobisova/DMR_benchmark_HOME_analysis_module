@@ -18,6 +18,6 @@ setup(
     ],
     author_email = 'akanksha.srivastava@research.uwa.edu.au',
     
-    scripts = ["scripts/HOME-pairwise","scripts/HOME-timeseries"],
+    scripts = ["scripts/HOME-pairwise"],
     packages = ['HOME'],
 )
