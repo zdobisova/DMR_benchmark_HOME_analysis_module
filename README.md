@@ -4,6 +4,7 @@
 ```bash
 conda env create environment.yml
 source activate HOMEenv
+bash environment_config.sh
 python setup.py install
 ```
 # Step 1: creating .lab file
