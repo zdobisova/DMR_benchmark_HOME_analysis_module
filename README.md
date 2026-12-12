@@ -10,9 +10,9 @@ python setup.py install
 for HOME input, you first need to create 'treatment_control.lab' file containing  sample names and sample paths for each replicate (TAB sep); each sample info should be in different rows.
 
 ```bash
-bash create_lab.sh <indir> <outdir>
+bash create_lab.sh <indir>
 ```
-'indir' should contain .tsv files of the samples
+'indir' should contain .tsv files of the samples, the samples should have either the word treatment or control in their title
 
 # Step 2: running DMR analysis
 
