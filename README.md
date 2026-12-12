@@ -13,7 +13,7 @@ for HOME input, you first need to create 'treatment_control.lab' file containing
 ```bash
 bash create_lab.sh <indir> <group1> <group2>
 ```
-'indir' should contain .tsv files of the samples, the samples should have either the word treatment or control in their title
+'indir' should contain .tsv files of the samples
 
 'group1' and 'group2' should be contained within the title of the .tsv files
 
