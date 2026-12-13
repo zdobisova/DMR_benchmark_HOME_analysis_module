@@ -6,9 +6,12 @@ conda env create -f environment.yml
 source activate HOMEenv
 bash scripts/environment_config.sh
 python setup.py install
+HOME-pairwise 	-t CG 	-i <path_to_lab_file> 	-o <outdir>
+rm -r <outdir>/temp_HOME/
+rm -r <outdir>/HOME_pairwise_DMRs
 bash scripts/environment_config.sh
 ```
-yes, environment_config has to run twice 
+And now you're ready to simulate for real :)
 
 # Step 1: creating .lab file
 for HOME input, you first need to create `treatment_control.lab` file containing  sample names and sample paths for each replicate (TAB sep); each sample info should be in different rows.
