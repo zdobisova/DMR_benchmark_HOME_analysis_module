@@ -2,7 +2,7 @@
 
 # Activation of the environment and set up:
 ```bash
-conda env create environment.yml
+conda env create -f environment.yml
 source activate HOMEenv
 bash environment_config.sh
 python setup.py install
