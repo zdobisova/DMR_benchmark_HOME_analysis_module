@@ -8,6 +8,8 @@ bash scripts/environment_config.sh
 python setup.py install
 bash scripts/environment_config.sh
 ```
+yes, environment_config has to run twice 
+
 # Step 1: creating .lab file
 for HOME input, you first need to create `treatment_control.lab` file containing  sample names and sample paths for each replicate (TAB sep); each sample info should be in different rows.
 
@@ -21,7 +23,7 @@ bash create_lab.sh <indir> <group1> <group2>
 generated .lab file will be written in the input directory
 
 # Step 2: running DMR analysis
-***Very important!!! HAS TO RUN FROM `~HOME' FOLDER`** 
+***Very important!!! HAS TO RUN FROM `~HOME` FOLDER** 
 
 Also, outdir has to be empty.
 
