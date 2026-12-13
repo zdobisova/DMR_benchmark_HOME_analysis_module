@@ -22,6 +22,6 @@ generated .lab file will be written in the input directory
 # Step 2: running DMR analysis
 
 ```bash
-python HOME-pairwise 	-t CG 	-i <path_to_lab_file> 	-o <outdir>
+HOME-pairwise 	-t CG 	-i <path_to_lab_file> 	-o <outdir>
 ```
 also needs HOME-pairwise and HOME_R.R
