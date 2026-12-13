@@ -1,0 +1,14 @@
+Preparing the DMRs from HOME.....
+GOOD LUCK !
+Traceback (most recent call last):
+  File "/home/zuzka_dob/miniconda3/envs/HOMEenv/bin/HOME-pairwise", line 4, in <module>
+    __import__('pkg_resources').run_script('HOME==1.0.0', 'HOME-pairwise')
+  File "/home/zuzka_dob/miniconda3/envs/HOMEenv/lib/python2.7/site-packages/pkg_resources/__init__.py", line 748, in run_script
+    self.require(requires)[0].run_script(script_name, ns)
+  File "/home/zuzka_dob/miniconda3/envs/HOMEenv/lib/python2.7/site-packages/pkg_resources/__init__.py", line 1517, in run_script
+    exec(code, namespace, namespace)
+  File "/home/zuzka_dob/miniconda3/envs/HOMEenv/lib/python2.7/site-packages/HOME-1.0.0-py2.7.egg/EGG-INFO/scripts/HOME-pairwise", line 513, in <module>
+    output = [p.get() for p in process]
+  File "/home/zuzka_dob/miniconda3/envs/HOMEenv/lib/python2.7/multiprocessing/pool.py", line 572, in get
+    raise self._value
+Exception
