@@ -33,4 +33,3 @@ calc_pvals <- function(combmat, DX)
 p_value = apply(workingmat, 1, calc_pvals, DX)
 results=cbind(df1,p_value)
 write.table(results,file=file1,quote = FALSE, sep = "\t",row.names = FALSE)
-
