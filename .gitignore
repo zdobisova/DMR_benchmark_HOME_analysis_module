@@ -48,5 +48,7 @@ Temporary Items
 
 # dir created by HOME package installation
 HOME.egg-info
-# output data for debugging
+
+# output and input data for debugging
 output_data
+input_data/neurons
