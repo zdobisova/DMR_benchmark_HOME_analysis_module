@@ -18,7 +18,7 @@ argument_parser.add_argument("--data")
 args = argument_parser.parse_args()
 data_tar = args.data
 output_filename = args.output.split("methods.called_DMRs=")[1]
-output_dir = output_filename.replace(".gz", "")
+output_dir = output_filename.replace(".bed", "")
 if not os.path.isdir(output_dir):
     os.makedirs(output_dir)
 
@@ -100,8 +100,14 @@ try:
 finally:
     shutil.rmtree(temp_dir)
 
+# find output like /home/benr/msc_cbb/sta/project/DMR_benchmark/out/dataset.cyberDMR_sim/methods.home/home_predicted_DMRs/HOME_pairwise_DMRs/noh_sorted_control_sample_VS_noh_sorted_treatment_sample/HOME_DMRs_1.txt
+# some HOME_DMRs_*.txt 
+home_output_dir = os.path.join(output_dir, "HOME_pairwise_DMRs")
+for root, dirs, files in os.walk(home_output_dir):
+    for file in files:
+        if file.startswith("HOME_DMRs_") and file.endswith(".txt"):
+            home_output_file = os.path.join(root, file)
+            break
 
-    # # zip up the output directory after running the command
-    # results_file_path = os.path.join(output_dir, "cyberDMR_result.bed")
-    # with open(results_file_path, 'rb') as src, gzip.open(output_filename, 'wb') as dst:
-    #     dst.writelines(src)
+# copy to output_filename
+shutil.copy(home_output_file, output_filename)
