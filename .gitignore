@@ -45,3 +45,8 @@ $RECYCLE.BIN/
 Network Trash Folder
 Temporary Items
 .apdisk
+
+# dir created by HOME package installation
+HOME.egg-info
+# output data for debugging
+output_data
