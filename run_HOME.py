@@ -43,7 +43,7 @@ def run_subprocess(cmd):
         print("Command failed with return code:", e.returncode)
         print("Command output:", stdout.decode("utf-8", "replace"))
         print("Command errors:", stderr.decode("utf-8", "replace"))
-        raise
+        raise e
 
     return stdout
 

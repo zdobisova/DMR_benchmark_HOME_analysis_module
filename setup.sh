@@ -11,7 +11,10 @@ python scripts/setup.py install
 
 # Create HOME scripts directory and copy R script (needed for some godforsaken reason)
 mkdir -p "$CONDA_PREFIX/lib/python2.7/site-packages/HOME-1.0.0-py2.7.egg/HOME/scripts"
-cp scripts/HOME_R.R "$CONDA_PREFIX/lib/python2.7/site-packages/HOME-1.0.0-py2.7.egg/HOME/scripts/HOME_R.R"
+if [ ! -f "$CONDA_PREFIX/lib/python2.7/site-packages/HOME-1.0.0-py2.7.egg/HOME/scripts/HOME_R.R" ]; then
+    echo "Copying HOME_R.R script to HOME package scripts directory..."
+    cp scripts/HOME_R.R "$CONDA_PREFIX/lib/python2.7/site-packages/HOME-1.0.0-py2.7.egg/HOME/scripts/HOME_R.R"
+fi
 
 # IN PYTHON FILE #
 # Create lab file
