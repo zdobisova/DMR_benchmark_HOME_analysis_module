@@ -7,7 +7,7 @@ if [ -f "$PYTHON_DIR/_sysconfigdata_x86_64_conda_cos6_linux_gnu.py" ]; then
 fi
 
 # install HOME
-python scripts/setup.py install
+python setup.py install
 
 # Create HOME scripts directory and copy R script (needed for some godforsaken reason)
 mkdir -p "$CONDA_PREFIX/lib/python2.7/site-packages/HOME-1.0.0-py2.7.egg/HOME/scripts"

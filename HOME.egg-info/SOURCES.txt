@@ -1,4 +1,5 @@
 README.md
+setup.py
 HOME/HOME_functions.py
 HOME/HOME_timeseries_functions.py
 HOME/__init__.py
