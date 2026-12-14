@@ -46,9 +46,6 @@ Network Trash Folder
 Temporary Items
 .apdisk
 
-# dir created by HOME package installation
-HOME.egg-info
-
 # output and input data for debugging
 output_data
 input_data/neurons
