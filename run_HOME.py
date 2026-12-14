@@ -86,6 +86,9 @@ try:
     lab_file = [f for f in lab_file if f.endswith(".lab")][0] # get the first .lab file
     input_lab_file = os.path.join(home_dir, lab_file)
 
+    current_working_dir = os.getcwd()
+    print(current_working_dir)
+
     cmd = [
         "HOME-pairwise",
         "-t", "CG",
@@ -93,6 +96,7 @@ try:
         "-o", output_dir
     ]
     run_subprocess(cmd)
+
 finally:
     shutil.rmtree(temp_dir)
 
